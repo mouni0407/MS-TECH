@@ -1,0 +1,173 @@
+{
+  "users": [
+    {
+      "id": "8e8e",
+      "name": "mounikapappala",
+      "email": "mouni@gmail.com",
+      "mobile": "9618875591",
+      "area": "4th pahse kbhp",
+      "pincode": "34567"
+    },
+    {
+      "id": "9c63",
+      "name": "supriya",
+      "email": "sup@example.com",
+      "mobile": "9876543210",
+      "area": "Mehdipatanam",
+      "pincode": "505184"
+    },
+    {
+      "id": "2933",
+      "name": "thanush",
+      "email": "reddy@example.com",
+      "mobile": "9876543210",
+      "area": "hyderabad",
+      "pincode": "278546"
+    },
+    {
+      "id": "c040",
+      "name": "venky",
+      "email": "venky@gmail.com",
+      "mobile": "7654321897",
+      "area": "hyderabad",
+      "pincode": "500085"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "title": "Fjallraven - Foldsack No. 1 Backpack",
+      "price": 109.95,
+      "description": "Your perfect pack for everyday use and walks in the forest.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_.jpg",
+      "rating": {
+        "rate": 3.9,
+        "count": 120
+      }
+    },
+    {
+      "id": "2",
+      "title": "Mens Casual Premium Slim Fit T-Shirts",
+      "price": 22.3,
+      "description": "Slim-fitting style, contrast raglan long sleeve, three-button henley placket.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879_.jpg",
+      "rating": {
+        "rate": 4.1,
+        "count": 259
+      }
+    },
+    {
+      "id": "3",
+      "title": "Mens Cotton Jacket",
+      "price": 55.99,
+      "description": "Great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_.jpg",
+      "rating": {
+        "rate": 4.7,
+        "count": 500
+      }
+    },
+    {
+      "id": "4",
+      "title": "Mens Casual Slim Fit",
+      "price": 15.99,
+      "description": "The color could be slightly different between on the screen and in practice.",
+      "category": "men's clothing",
+      "image": "https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_.jpg",
+      "rating": {
+        "rate": 2.1,
+        "count": 430
+      }
+    },
+    {
+      "id": "5",
+      "title": "John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet",
+      "price": 695,
+      "description": "From our Legends Collection, inspired by mythical dragon stories.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_.jpg",
+      "rating": {
+        "rate": 4.6,
+        "count": 400
+      }
+    },
+    {
+      "id": "6",
+      "title": "Solid Gold Petite Micropave ",
+      "price": 168,
+      "description": "Satisfaction guaranteed. Return or exchange any order within 30 days.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_.jpg",
+      "rating": {
+        "rate": 3.9,
+        "count": 70
+      }
+    },
+    {
+      "id": "7",
+      "title": "White Gold Plated Stainless Steel Double",
+      "price": 9.99,
+      "description": "Classic and timeless design, perfect for any occasion.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_.jpg",
+      "rating": {
+        "rate": 4.7,
+        "count": 150
+      }
+    },
+    {
+      "id": "8",
+      "title": "Pierced Owl Rose Gold Plated Stainless Steel Double",
+      "price": 10.99,
+      "description": "Elegant design with a touch of sophistication.",
+      "category": "jewelery",
+      "image": "https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_.jpg",
+      "rating": {
+        "rate": 4.5,
+        "count": 200
+      }
+    },
+    {
+      "id": "9",
+      "title": "WD 2TB Elements Portable External Hard Drive - USB 3.0",
+      "price": 64,
+      "description": "Portable storage solution with high-speed data transfer.",
+      "category": "electronics",
+      "image": "https://fakestoreapi.com/img/61pWzhdJNwL._AC_UL640_QL65_ML3_.jpg",
+      "rating": {
+        "rate": 4.8,
+        "count": 150
+      }
+    }
+  ],
+  "cart": [],
+  "loginUsers": [
+    {
+      "id": "ac44",
+      "username": "dev",
+      "email": "mouni@gmail.com",
+      "phone": "961889770",
+      "password": "12345",
+      "loggedIn": false
+    },
+    {
+      "id": "bc37",
+      "username": "Mouni",
+      "email": "sharma@example.com",
+      "phone": "90489568wp9",
+      "password": "1234567",
+      "loggedIn": false
+    },
+    {
+      "id": "fdb3",
+      "username": "mounika",
+      "email": "mounika@gmail.com",
+      "phone": "+91 98494 75876",
+      "password": "0407",
+      "loggedIn": true
+    }
+  ]
+}
